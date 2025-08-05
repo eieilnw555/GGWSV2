@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="341.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/mosdk_id_announcement_form_header" android:background="#ffffffff" android:layout_width="315.0dip" android:layout_height="36.0dip" android:layout_marginLeft="13.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="13.0dip" android:layout_centerHorizontal="true">
+        <TextView android:textSize="24.0sp" android:textColor="#fffc7c21" android:id="@id/mosdk_id_announcement_form_headr_title_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="游戏活动" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <View android:id="@id/mosdk_id_announcement_form_headr_line" android:background="#ffb7b7b7" android:layout_width="315.0dip" android:layout_height="1.0dip" android:layout_below="@id/mosdk_id_announcement_form_header" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/mosdk_id_announcement_form_content" android:background="#ffffffff" android:layout_width="315.0dip" android:layout_height="151.0dip" android:layout_below="@id/mosdk_id_announcement_form_headr_line" android:layout_centerHorizontal="true">
+        <ListView android:id="@id/mosdk_id_announcement_content_items_listview" android:layout_width="79.0dip" android:layout_height="wrap_content" />
+        <View android:id="@id/mosdk_id_announcement_content_items_listview_line" android:background="#ffb7b7b7" android:layout_width="1.0dip" android:layout_height="151.0dip" android:layout_toRightOf="@id/mosdk_id_announcement_content_items_listview" />
+        <ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/mosdk_id_announcement_content_items_listview_line" android:layout_toEndOf="@id/mosdk_id_announcement_content_items_listview_line">
+            <TextView android:textSize="9.0sp" android:textColor="#ff000000" android:id="@id/mosdk_id_announcement_content_texview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="20.0dip" android:text="你哈爱大海的几点睡的喷水电机贾斯丁解散奇偶涉及到开裆裤空数据卡卡卡卡加的鸡蛋就是就是快到年底时美少年模式的奶静安嘉技术的南宁市接电话的哈哈是玛吉斯" />
+        </ScrollView>
+    </RelativeLayout>
+    <View android:id="@id/mosdk_id_announcement_form_footer_line" android:background="#ffb7b7b7" android:layout_width="315.0dip" android:layout_height="1.0dip" android:layout_below="@id/mosdk_id_announcement_form_content" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/mosdk_id_announcement_form_footer" android:background="#ffffffff" android:layout_width="315.0dip" android:layout_height="27.0dip" android:layout_below="@id/mosdk_id_announcement_form_footer_line" android:layout_centerHorizontal="true" />
+    <Button android:id="@id/mosdk_id_announcement_form_header_close_button" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

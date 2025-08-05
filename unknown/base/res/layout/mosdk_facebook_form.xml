@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/mosdk_facebook_main" android:layout_width="370.0dip" android:layout_height="260.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/mosdk_facebook_maincontent" android:layout_width="319.0dip" android:layout_height="220.0dip" android:layout_marginTop="15.0dip" android:layout_centerHorizontal="true">
+        <RelativeLayout android:id="@id/mosdk_facebook_header" android:background="#004a4a4a" android:layout_width="298.0dip" android:layout_height="25.0dip" android:layout_marginTop="9.0dip" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/mosdk_facebook_content" android:layout_width="290.0dip" android:layout_height="133.0dip" android:layout_marginLeft="18.0dip" android:layout_marginTop="5.0dip" android:layout_below="@id/mosdk_facebook_header" />
+        <RelativeLayout android:id="@id/mosdk_facebook_bottom_content" android:background="#00ffffff" android:layout_width="298.0dip" android:layout_height="36.0dip" android:layout_below="@id/mosdk_facebook_content" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/mosdk_facebook_close" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginTop="-25.0dip" android:layout_alignTop="@id/mosdk_facebook_maincontent" android:layout_marginEnd="-15.0dip" android:layout_alignEnd="@id/mosdk_facebook_maincontent" />
+</RelativeLayout>

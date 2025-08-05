@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:orientation="vertical" android:background="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/mosdk_activity_two_dot_image_0" android:layout_width="320.0dip" android:layout_height="252.0dip" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="320.0dip" android:layout_height="252.0dip" android:layout_centerInParent="true">
+        <RelativeLayout android:layout_width="320.0dip" android:layout_height="30.0dip">
+            <ImageView android:id="@id/mosdk_activity_two_dot_image_1" android:layout_width="8.0dip" android:layout_height="8.0dip" android:layout_marginTop="11.0dip" android:layout_marginRight="15.0dip" android:layout_toLeftOf="@id/mosdk_id_activity_model2_title" />
+            <TextView android:textColor="#fffdfd40" android:id="@id/mosdk_id_activity_model2_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点赞活动" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/mosdk_activity_two_dot_image_2" android:layout_width="8.0dip" android:layout_height="8.0dip" android:layout_marginLeft="15.0dip" android:layout_marginTop="11.0dip" android:layout_toRightOf="@id/mosdk_id_activity_model2_title" />
+            <Button android:id="@id/mosdk_id_activity_model2_close_btn" android:layout_width="55.0dip" android:layout_height="24.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="320.0dip" android:layout_height="172.0dip">
+            <ImageView android:id="@id/mosdk_id_activity_model2_content_imageview" android:layout_width="300.0dip" android:layout_height="172.0dip" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="320.0dip" android:layout_height="50.0dip">
+            <Button android:textColor="#fffdfd40" android:id="@id/mosdk_id_activity_model2_go_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="立即前往" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

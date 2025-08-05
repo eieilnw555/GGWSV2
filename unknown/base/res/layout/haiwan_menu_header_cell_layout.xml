@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="105.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/haiwan_cell_avatar_imageview" android:layout_width="49.0dip" android:layout_height="49.0dip" android:layout_marginTop="7.0dip" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff333333" android:id="@id/haiwan_cell_user_account_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:layout_below="@id/haiwan_cell_avatar_imageview" android:layout_centerHorizontal="true" android:textAlignment="center" />
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff333333" android:id="@id/haiwan_cell_user_id_textview" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_below="@id/haiwan_cell_user_account_textview" android:layout_centerHorizontal="true" android:textAlignment="center" />
+</RelativeLayout>

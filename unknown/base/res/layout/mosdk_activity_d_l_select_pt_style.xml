@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0sp" android:textColor="#ffdca63b" android:id="@id/mosdk_select_pt_activity_title" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="40.0dip" android:text="哈哈哈哈哈hahahahahahahhahahahahahahahahahahahahahah" />
+            <TextView android:textSize="20.0sp" android:textColor="#ffec0000" android:id="@id/mosdk_select_pt_activty_content_des" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="呵呵呵呵额呵呵额额哈哈哈哈哈" android:layout_below="@id/mosdk_select_pt_activity_title" />
+            <Button android:id="@id/mosdk_select_pt_activity_close_btn" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_alignTop="@id/mosdk_select_pt_activity_title" android:layout_alignEnd="@id/mosdk_select_pt_activity_title" />
+            <com.feyvtedd.mdeivy.wsrbe.wyzf.DLStyleGridView android:id="@id/mosdk_select_pt_gridview" android:paddingLeft="30.0dip" android:paddingRight="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:verticalSpacing="25.0dip" android:numColumns="2" android:layout_below="@id/mosdk_select_pt_activty_content_des" />
+            <RelativeLayout android:id="@id/mosdk_select_pt_activity_discount_view" android:background="@drawable/mosdk_select_pt_actyvity_des_board" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="50.0dip" android:layout_below="@id/mosdk_select_pt_gridview">
+                <TextView android:textSize="25.0sp" android:textColor="#ff000000" android:id="@id/mosdk_select_pt_p_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="$0.99" android:layout_centerHorizontal="true" />
+                <RelativeLayout android:id="@id/mosdk_select_dicount_iocon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_below="@id/mosdk_select_pt_p_title" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="20.0sp" android:textColor="#ff000000" android:id="@id/mosdk_select_dicount_iocon_des" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Discount" android:layout_centerVertical="true" android:textAlignment="viewEnd" />
+                    <ImageView android:id="@id/mosdk_select_dicount_iocon" android:layout_width="75.5dip" android:layout_height="30.0dip" android:layout_marginLeft="15.0dip" android:layout_toRightOf="@id/mosdk_select_dicount_iocon_des" />
+                </RelativeLayout>
+                <TextView android:textSize="22.0sp" android:textColor="#ff000000" android:id="@id/mosdk_select_pt_origin_pri_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="Origin: $1.00" android:layout_below="@id/mosdk_select_dicount_iocon_bg" android:layout_centerHorizontal="true" />
+                <View android:background="#fffb0000" android:layout_width="fill_parent" android:layout_height="1.5dip" android:layout_marginLeft="50.0dip" android:layout_marginRight="50.0dip" android:layout_marginBottom="10.0dip" android:layout_alignBottom="@id/mosdk_select_pt_origin_pri_label" />
+                <TextView android:textSize="25.0sp" android:textColor="#ffeb0000" android:id="@id/mosdk_select_pt_dicount_pri_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:text="Discount: $0.99" android:layout_below="@id/mosdk_select_pt_origin_pri_label" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

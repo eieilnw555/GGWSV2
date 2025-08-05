@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/mosdk_facebook_form_like" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:id="@id/mosdk_id_ad" android:background="@color/mosdk_platform_color_9" android:layout_width="290.0dip" android:layout_height="133.0dip" android:scaleType="fitXY" />
+    <ImageView android:id="@id/mosdk_id_img" android:background="@drawable/mosdk_platform_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</RelativeLayout>

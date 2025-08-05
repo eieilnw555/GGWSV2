@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/id_mosdk_fw_sv_content" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <WebView android:id="@id/id_mosdk_fw_sv_lview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <Button android:id="@id/id_mosdk_fw_sv_close_button" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_alignTop="@id/id_mosdk_fw_sv_lview" android:layout_alignRight="@id/id_mosdk_fw_sv_lview" android:layout_alignEnd="@id/id_mosdk_fw_sv_lview" />
+    </RelativeLayout>
+</RelativeLayout>

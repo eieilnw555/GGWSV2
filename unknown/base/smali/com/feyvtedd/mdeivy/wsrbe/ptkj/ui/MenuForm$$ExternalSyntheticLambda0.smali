@@ -1,0 +1,34 @@
+.class public final synthetic Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm$$ExternalSyntheticLambda0;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm$$ExternalSyntheticLambda0;->f$0:Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm$$ExternalSyntheticLambda0;->f$0:Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm;
+
+    invoke-static {v0, p1}, Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm;->$r8$lambda$S_N9es_AY98qiz5Xdoz7eJdMUDk(Lcom/feyvtedd/mdeivy/wsrbe/ptkj/ui/MenuForm;Landroid/view/View;)V
+
+    return-void
+.end method

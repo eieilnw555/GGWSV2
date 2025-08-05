@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:theme="@style/mosdk_style_activity" android:orientation="vertical" android:background="@color/mosdk_color_form_bg" android:layout_width="@dimen/mosdk_dim_form_width" android:layout_height="@dimen/mosdk_dim_form_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/mosdk_color_tb_bg" android:layout_width="fill_parent" android:layout_height="@dimen/mosdk_dim_tb_height">
+        <ImageButton android:id="@id/mosdk_id_back" android:background="@color/mosdk_platform_color_0" android:layout_width="@dimen/mosdk_dim_tb_btn_back_width" android:layout_height="@dimen/mosdk_dim_tb_btn_back_height" android:layout_alignParentLeft="true" android:contentDescription="@string/mosdk_platform_str_btn_back" />
+        <ImageButton android:id="@id/mosdk_id_close" android:background="@color/mosdk_platform_color_0" android:layout_width="@dimen/mosdk_dim_tb_btn_close_width" android:layout_height="@dimen/mosdk_dim_tb_btn_close_height" android:layout_alignParentRight="true" android:contentDescription="@string/mosdk_platform_str_btn_close" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:textSize="@dimen/mosdk_dim_tb_title_size" android:textColor="@color/mosdk_color_tb_title" android:id="@id/mosdk_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <WebView android:id="@id/wvWeb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

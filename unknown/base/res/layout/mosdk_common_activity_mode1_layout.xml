@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="345.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/id_mosdk_activity_mode1_content_image_view" android:layout_width="315.0dip" android:layout_height="188.0dip" android:layout_marginTop="15.0dip" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/id_mosdk_activity_mode1_decription_view" android:visibility="gone" android:layout_width="212.0dip" android:layout_height="wrap_content" android:layout_marginTop="55.0dip" android:layout_centerHorizontal="true">
+        <ScrollView android:background="#ffffffff" android:layout_width="182.0dip" android:layout_height="109.0dip" android:layout_marginTop="15.0dip" android:layout_centerHorizontal="true">
+            <TextView android:textSize="11.0sp" android:textColor="#ff000000" android:id="@id/id_mosdk_activity_mode1_description_content_textview" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </ScrollView>
+        <Button android:id="@id/id_mosdk_activity_mode1_close_descripyion_btn" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/id_mosdk_activity_mode1_bottom_view" android:background="#ffffffff" android:layout_width="315.0dip" android:layout_height="44.0dip" android:layout_below="@id/id_mosdk_activity_mode1_content_image_view" android:layout_centerHorizontal="true">
+        <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/id_mosdk_activity_mode1_goto_activity_btn" android:background="#fffc7c21" android:layout_width="57.0dip" android:layout_height="21.0dip" android:text="参加活动" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        <Button android:id="@id/id_mosdk_activity_mode1_show_description_btn" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="10.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <Button android:id="@id/id_mosdk_activity_close_activity_btn" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

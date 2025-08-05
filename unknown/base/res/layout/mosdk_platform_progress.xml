@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/mosdk_style_activity" android:background="@color/mosdk_color_form_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:id="@id/mosdk_id_ad" android:background="@color/mosdk_platform_color_9" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    <ImageView android:id="@id/mosdk_id_img" android:background="@drawable/mosdk_platform_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/mosdk_title_bar" android:background="@color/mosdk_platform_color_9" android:layout_width="fill_parent" android:layout_height="@dimen/mosdk_dim_tb_height" android:layout_alignParentBottom="true">
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:textSize="@dimen/mosdk_font_size_2" android:textColor="@color/mosdk_color_tb_title" android:id="@id/mosdk_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/mosdk_line_padding" android:layout_marginRight="@dimen/mosdk_line_padding" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ProgressBar android:id="@id/mosdk_progress_bar" android:layout_width="fill_parent" android:layout_height="2.0dip" android:progressDrawable="@drawable/mosdk_p_bar" android:layout_alignParentBottom="true" style="?android:progressBarStyleHorizontal" />
+</RelativeLayout>

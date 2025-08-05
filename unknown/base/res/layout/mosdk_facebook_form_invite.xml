@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#00ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/mosdk_invite_content" android:layout_width="fill_parent" android:layout_height="46.0dip" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <Button android:id="@id/mosdk_facebook_invite_detail_img" android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_centerVertical="true" android:layout_marginStart="8.0dip" android:layout_alignParentStart="true" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/mosdk_fb_like_color_text" android:id="@id/mosdk_facebook_invite_detail_target" android:layout_width="47.0dip" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:layout_centerVertical="true" android:layout_toEndOf="@id/mosdk_facebook_invite_detail_img" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/mosdk_fb_like_color_text" android:id="@id/mosdk_facebook_invite_detail_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="6.0dip" android:layout_toStartOf="@id/mosdk_facebook_invite_detail_button" android:layout_toEndOf="@id/mosdk_facebook_invite_detail_target" />
+        <Button android:textSize="12.0sp" android:textColor="@color/mosdk_fb_like_color_text" android:id="@id/mosdk_facebook_invite_detail_button" android:layout_width="55.0dip" android:layout_height="23.5dip" android:layout_centerVertical="true" android:layout_marginEnd="8.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <View android:background="#ff5c5c5c" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/mosdk_invite_content" />
+</RelativeLayout>

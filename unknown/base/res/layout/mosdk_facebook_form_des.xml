@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/mosdk_facebook_des" android:layout_width="319.0dip" android:layout_height="220.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/mosdk_facebook_des_frame" android:layout_width="191.0dip" android:layout_height="141.0dip" android:layout_centerInParent="true" android:alpha="1.0">
+        <TextView android:textSize="10.0sp" android:textColor="#ff000000" android:id="@id/mosdk_facebook_des_content" android:layout_width="160.0dip" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/mosdk_facebook_des_close" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginTop="-20.0dip" android:layout_alignTop="@id/mosdk_facebook_des_frame" android:contentDescription="TODO" android:layout_marginEnd="-15.0dip" android:layout_alignEnd="@id/mosdk_facebook_des_frame" />
+</RelativeLayout>
